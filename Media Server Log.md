@@ -7,6 +7,8 @@ To build a AI agent that responds similar to Chatgpt OPENAI model on local Web I
 ## Model (Huihui-Qwen3.5-9B-abliterated-GGUF)
 I will be using the following model found on HuggingFace GitHub -- [https://huggingface.co/Abiray/Huihui-Qwen3.5-9B-abliterated-GGUF](url)
 
+You can use [https://huggingface.co/](url) to find all sorts of custom-built LLMs that can run on your hardware.
+
 
 ## Step 1: Install Ollama
 
