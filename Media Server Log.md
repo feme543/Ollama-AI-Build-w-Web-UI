@@ -14,4 +14,10 @@ I will be using the following model found on HuggingFace GitHub -- [https://hugg
 2. Run OllamaSetup.exe and click Install—it installs per-user under %LOCALAPPDATA%\Programs\Ollama, adds ollama to your PATH, and starts the background service automatically.
 3. Open a new PowerShell window and run ollama --version to verify Ollama Version
 
-## Step 2: 
+## Step 2: Set Flash Attention and 8-bit KV cache quantization to be persistent in User Enviroment
+
+Set Flash Attention and 8-bit KV cache quantization as persistent user environment variables in PowerShell.
+This sets the VRAM flags so longer chats stay available within my 8 GB RTX 3060 Ti GPU
+
+1. setx OLLAMA_FLASH_ATTENTION 1
+2. setx OLLAMA_KV_CACHE_TYPE q8_0
