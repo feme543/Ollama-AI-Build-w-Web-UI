@@ -9,6 +9,9 @@ I will be using the following model found on HuggingFace GitHub -- [https://hugg
 
 You can use [https://huggingface.co/](url) to find all sorts of custom-built LLMs that can run on your hardware.
 
+The site contains GGUF (GPT-Generated Unified Formats).
+GGUF is a self-contained binary format for running quantized large language models (LLMs) locally, packing weights, tokenizer info, and metadata into a single memory-mappable file.
+
 
 ## Step 1: Install Ollama
 
@@ -23,3 +26,9 @@ This sets the VRAM flags so longer chats stay available within my 8 GB NVIDIA RT
 
 1. setx OLLAMA_FLASH_ATTENTION 1
 2. setx OLLAMA_KV_CACHE_TYPE q8_0
+
+## Step 3: Install Build from HuggingFace.co\
+
+We've selected Huihui-Qwen3.5-9B-abliterated-GGUF:Q4_K_M for our machine
+Run the following to install
+1. ollama pull hf.co/Abiray/Huihui-Qwen3.5-9B-abliterated-GGUF:Q4_K_M
