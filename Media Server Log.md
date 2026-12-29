@@ -19,7 +19,7 @@ You can use [https://huggingface.co/](url) to find all sorts of custom-built LLM
 ## Step 2: Set Flash Attention and 8-bit KV cache quantization to be persistent in User Enviroment
 
 Set Flash Attention and 8-bit KV cache quantization as persistent user environment variables in PowerShell.
-This sets the VRAM flags so longer chats stay available within my 8 GB RTX 3060 Ti GPU
+This sets the VRAM flags so longer chats stay available within my 8 GB NVIDIA RTX 3060 Ti GPU
 
 1. setx OLLAMA_FLASH_ATTENTION 1
 2. setx OLLAMA_KV_CACHE_TYPE q8_0
