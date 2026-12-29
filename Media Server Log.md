@@ -1,21 +1,17 @@
-# Proxmox Media Server Build Log
+# Ollama-AI-Build-with-Web-UI
 
-## Hardware & Storage
-- Host:
-- Boot drive:
-- Media storage:
+## Purpose
+To build a AI agent that responds similar to Chatgpt OPENAI model on local Web Interface for training purposes.
 
-## Network
-- Host IP:
-- Router / DNS notes:
 
-## VMs & Containers
-- ID / Name:
-- OS:
-- CPU / RAM:
+## Model (Huihui-Qwen3.5-9B-abliterated-GGUF)
+I will be using the following model found on HuggingFace GitHub -- [https://huggingface.co/Abiray/Huihui-Qwen3.5-9B-abliterated-GGUF](url)
 
-## Tools Used
-### Prowlarr - An open source indexer manager that feeds directly into Sonarr (TV Shows) and Radarr (Movies). Tracks torrent trackers and links to Sonarr and Radarr
-### Sonarr -  An open-source Personal Video Recorder (PVR) application for Usenet and BitTorrent users that automatically monitors RSS feeds for new episodes of TV shows, sends them to a separate download client, and renames and sorts the finished files into your media library.
-### Radarr - A movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available. Note that only one type of a given movie is supported. If you want both a 4k version and 1080p version of a given movie you will need multiple instances.
-## Running Notes
+
+## Step 1: Install Ollama
+
+1. Grab the Windows installer from the Ollama download page [https://ollama.com/](url) (OllamaSetup.exe).
+2. Run OllamaSetup.exe and click Install—it installs per-user under %LOCALAPPDATA%\Programs\Ollama, adds ollama to your PATH, and starts the background service automatically.
+3. Open a new PowerShell window and run ollama --version to verify Ollama Version
+
+## Step 2: 
